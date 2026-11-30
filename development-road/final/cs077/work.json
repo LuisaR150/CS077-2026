@@ -131,7 +131,7 @@
     "dailyDraft": {
       "meeting": "CS077-2026-11-30",
       "worked": "Updated the PilotCat main menu typography in MainMenu.unity to match our UI mockup. I imported the Fredoka-Bold font into Unity, generated a Fredoka-Bold SDF TextMeshPro font asset via the Font Asset Creator, and applied the new font, vertex colors, and outline styling to the Play and Settings button labels.",
-      "next": "",
+      "next": "Create and import custom sprites for the pill-shaped Play button (with the paw icon) and the cat-shaped Settings button to replace the default Unity UI button backgrounds in MainMenu.unity.",
       "blocker": "",
       "evidence": ""
     },
