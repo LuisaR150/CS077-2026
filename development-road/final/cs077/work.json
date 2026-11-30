@@ -227,8 +227,8 @@
         "title": "Storyboard",
         "owner": "Vinh Khang Nguyen Pham",
         "due": "2026-11-18T23:59",
-        "done": false,
-        "result": "",
+        "done": true,
+        "result": "Character Dialogs",
         "description": "Understanding of the world's story",
         "nodeId": "a8ea11a7-c709-4734-9c37-7f1644dc02ac",
         "dependsOn": []
@@ -426,8 +426,8 @@
         "title": "Storyboard",
         "owner": "Vinh Khang Nguyen Pham",
         "due": "2026-11-18T23:59",
-        "done": false,
-        "result": "",
+        "done": true,
+        "result": "Character Dialogs",
         "description": "Understanding of the world's story",
         "nodeId": "a8ea11a7-c709-4734-9c37-7f1644dc02ac",
         "dependsOn": []
