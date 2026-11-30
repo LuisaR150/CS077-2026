@@ -130,9 +130,9 @@
     "evidence": {},
     "dailyDraft": {
       "meeting": "CS077-2026-11-30",
-      "worked": "Imported the Fredoka-Bold font into Unity to match our PilotCat main menu mockup and generated the Fredoka-Bold SDF TextMeshPro font asset in the Font Asset Creator. I also started working with Roman on adding click functionality to the Play and Settings buttons.",
-      "next": "Create and import custom sprites for the pill-shaped Play button (with the paw icon) and the cat-shaped Settings button to replace the default Unity UI button backgrounds in MainMenu.unity.",
-      "blocker": "",
+      "worked": "Imported the Fredoka-Bold font into Unity to match our PilotCat main menu mockup and generated the Fredoka-Bold SDF TextMeshPro font asset in the Font Asset Creator. I also worked with Roman on adding click functionality to the Start and Settings buttons.",
+      "next": "Apply the Fredoka-Bold SDF font, vertex colors, and outline styling to the Play and Settings button labels in MainMenu.unity, and finish adding the script to the button OnClick() events so Start loads the game scene and Settings opens the options panel.",
+      "blocker": "The updated button functionality code is currently only showing up on Roman's Unity editor and hasn't synced to mine yet. We are checking our Git branch and Unity project files so both of us have the latest MainMenu script changes.",
       "evidence": ""
     },
     "requirements": [
