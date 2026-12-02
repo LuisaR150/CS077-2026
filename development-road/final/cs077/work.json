@@ -129,11 +129,11 @@
     },
     "evidence": {},
     "dailyDraft": {
-      "meeting": "CS077-2026-11-30",
-      "worked": "Imported the Fredoka-Bold font into Unity to match our PilotCat main menu mockup and generated the Fredoka-Bold SDF TextMeshPro font asset in the Font Asset Creator. I also worked with Roman on adding click functionality to the Start and Settings buttons.",
-      "next": "Apply the Fredoka-Bold SDF font, vertex colors, and outline styling to the Play and Settings button labels in MainMenu.unity, and finish adding the script to the button OnClick() events so Start loads the game scene and Settings opens the options panel.",
-      "blocker": "The updated button functionality code is currently only showing up on Roman's Unity editor and hasn't synced to mine yet. We are checking our Git branch and Unity project files so both of us have the latest MainMenu script changes.",
-      "evidence": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/commit/b0aa00e2ddba828d6e338bbd6f9b1eeb24f688e3"
+      "meeting": "CS077-2026-12-02",
+      "worked": "Rebuilt and styled the arcade UI in MainScene.unity, adding the top-left HUD pill (HudPill) and the ending summary card (EndingCard and RestartPill) with Fredoka-Bold SDF typography and a cream/crimson palette. Created and attached ArcadeUIController.cs on the Canvas to hide HUD elements during the briefing screen, clean up duplicate restart prompts, and style ending titles. Reset startingCatNip to 0 and pushed the updated UI files to main.",
+      "next": "Add the golden BeaconAlertPill container behind MessageText for top-center alerts and adjust the green beacon beam material to be soft and translucent.",
+      "blocker": "None",
+      "evidence": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/commit/2b94814be30a72414af0fdfa40c48424d53edcf9"
     },
     "requirements": [
       {
@@ -442,6 +442,34 @@
           {
             "title": "Project core/foundation",
             "due": "2026-11-18T23:59",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-02",
+        "revision": 1,
+        "worked": "Rebuilt and styled the arcade UI in MainScene.unity, adding the top-left HUD pill (HudPill) and the ending summary card (EndingCard and RestartPill) with Fredoka-Bold SDF typography and a cream/crimson palette. Created and attached ArcadeUIController.cs on the Canvas to hide HUD elements during the briefing screen, clean up duplicate restart prompts, and style ending titles. Reset startingCatNip to 0 and pushed the updated UI files to main.",
+        "next": "Add the golden BeaconAlertPill container behind MessageText for top-center alerts and adjust the green beacon beam material to be soft and translucent.",
+        "blocker": "None",
+        "evidence": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/commit/2b94814be30a72414af0fdfa40c48424d53edcf9",
+        "tasks": [
+          {
+            "title": "Project core/foundation",
+            "due": "2026-11-18T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Playable Prototype",
+            "due": "2026-12-09T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Modular Architecture",
+            "due": "2026-12-14T23:59",
             "done": false,
             "result": ""
           }
