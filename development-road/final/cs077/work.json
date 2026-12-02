@@ -224,7 +224,7 @@
     "tasks": [
       {
         "id": "node-a8ea11a7-c709-4734-9c37-7f1644dc02ac",
-        "title": "Storyboard",
+        "title": "World Story",
         "owner": "Vinh Khang Nguyen Pham",
         "due": "2026-11-18T23:59",
         "done": true,
@@ -235,14 +235,16 @@
       },
       {
         "id": "node-c355e679-84ad-4b40-87f2-6a92299627d0",
-        "title": "Repos and task management",
+        "title": "Source + Evidence",
         "owner": "Pascual Ramirez",
         "due": "2026-11-18T23:59",
         "done": false,
         "result": "",
         "description": "Repo organization and team task list off platform",
         "nodeId": "c355e679-84ad-4b40-87f2-6a92299627d0",
-        "dependsOn": []
+        "dependsOn": [
+          "node-a8ea11a7-c709-4734-9c37-7f1644dc02ac"
+        ]
       },
       {
         "id": "609b996b-d62c-47bd-8a88-a56e209e4b85",
@@ -273,7 +275,7 @@
         "due": "2026-12-09T23:59",
         "done": false,
         "result": "",
-        "description": "Have promotional items",
+        "description": "Have promotional items:\nIllustrated promotion\nProject T shirt design mockup\nProject Logo + Title",
         "nodeId": "",
         "dependsOn": []
       },
@@ -317,6 +319,21 @@
         "dependsOn": [
           "69fdeda5-6042-4a32-aa2a-ecdcedc94776",
           "4f5c39e3-3bce-4e9a-8204-84ed8450b9b5"
+        ]
+      },
+      {
+        "id": "3c588b94-5b5c-469b-9522-055052650d5c",
+        "title": "Itch.io page",
+        "owner": "Kevin F",
+        "due": "2026-12-14T23:59",
+        "done": false,
+        "result": "",
+        "description": "Draft Page, KEEP IT DRAFT PAGE UNTIL RELEASE",
+        "nodeId": "",
+        "dependsOn": [
+          "aba50f89-f5a2-4f78-81a7-ae488d6c77bb",
+          "4f5c39e3-3bce-4e9a-8204-84ed8450b9b5",
+          "69fdeda5-6042-4a32-aa2a-ecdcedc94776"
         ]
       }
     ],
@@ -481,7 +498,7 @@
     "tasks": [
       {
         "id": "node-a8ea11a7-c709-4734-9c37-7f1644dc02ac",
-        "title": "Storyboard",
+        "title": "World Story",
         "owner": "Vinh Khang Nguyen Pham",
         "due": "2026-11-18T23:59",
         "done": true,
@@ -492,14 +509,16 @@
       },
       {
         "id": "node-c355e679-84ad-4b40-87f2-6a92299627d0",
-        "title": "Repos and task management",
+        "title": "Source + Evidence",
         "owner": "Pascual Ramirez",
         "due": "2026-11-18T23:59",
         "done": false,
         "result": "",
         "description": "Repo organization and team task list off platform",
         "nodeId": "c355e679-84ad-4b40-87f2-6a92299627d0",
-        "dependsOn": []
+        "dependsOn": [
+          "node-a8ea11a7-c709-4734-9c37-7f1644dc02ac"
+        ]
       },
       {
         "id": "609b996b-d62c-47bd-8a88-a56e209e4b85",
@@ -530,7 +549,7 @@
         "due": "2026-12-09T23:59",
         "done": false,
         "result": "",
-        "description": "Have promotional items",
+        "description": "Have promotional items:\nIllustrated promotion\nProject T shirt design mockup\nProject Logo + Title",
         "nodeId": "",
         "dependsOn": []
       },
@@ -574,6 +593,21 @@
         "dependsOn": [
           "69fdeda5-6042-4a32-aa2a-ecdcedc94776",
           "4f5c39e3-3bce-4e9a-8204-84ed8450b9b5"
+        ]
+      },
+      {
+        "id": "3c588b94-5b5c-469b-9522-055052650d5c",
+        "title": "Itch.io page",
+        "owner": "Kevin F",
+        "due": "2026-12-14T23:59",
+        "done": false,
+        "result": "",
+        "description": "Draft Page, KEEP IT DRAFT PAGE UNTIL RELEASE",
+        "nodeId": "",
+        "dependsOn": [
+          "aba50f89-f5a2-4f78-81a7-ae488d6c77bb",
+          "4f5c39e3-3bce-4e9a-8204-84ed8450b9b5",
+          "69fdeda5-6042-4a32-aa2a-ecdcedc94776"
         ]
       }
     ]
