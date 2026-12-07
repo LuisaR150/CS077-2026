@@ -132,8 +132,8 @@
       "meeting": "CS077-2026-12-07",
       "worked": "Refined and cleaned up the programmer-focused logic flowchart covering Unity lifecycle hooks, pause/state flow, collisions and stat/HUD events, win/loss evaluation, and save/load persistence so connectors and labels don't overlap. Committed the flowchart files to the Notes/ directory in CS077-Gaterollers_Das-Finale.",
       "next": "Review the committed flowcharts in Notes/ with the team and move on to the next assigned development/documentation task",
-      "blocker": "",
-      "evidence": ""
+      "blocker": "None at the moment",
+      "evidence": "CS077-Gaterollers_Das-Finale/Notes/Logic_Flowchart.drawio and CS077-Gaterollers_Das-Finale/Notes/User_Flowchart.drawio"
     },
     "requirements": [
       {
@@ -454,6 +454,34 @@
         "next": "Add the golden BeaconAlertPill container behind MessageText for top-center alerts and adjust the green beacon beam material to be soft and translucent.",
         "blocker": "None",
         "evidence": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/commit/2b94814be30a72414af0fdfa40c48424d53edcf9",
+        "tasks": [
+          {
+            "title": "Project core/foundation",
+            "due": "2026-11-18T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Playable Prototype",
+            "due": "2026-12-09T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Modular Architecture",
+            "due": "2026-12-14T23:59",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "revision": 1,
+        "worked": "Refined and cleaned up the programmer-focused logic flowchart covering Unity lifecycle hooks, pause/state flow, collisions and stat/HUD events, win/loss evaluation, and save/load persistence so connectors and labels don't overlap. Committed the flowchart files to the Notes/ directory in CS077-Gaterollers_Das-Finale.",
+        "next": "Review the committed flowcharts in Notes/ with the team and move on to the next assigned development/documentation task",
+        "blocker": "None at the moment",
+        "evidence": "CS077-Gaterollers_Das-Finale/Notes/Logic_Flowchart.drawio and CS077-Gaterollers_Das-Finale/Notes/User_Flowchart.drawio",
         "tasks": [
           {
             "title": "Project core/foundation",
