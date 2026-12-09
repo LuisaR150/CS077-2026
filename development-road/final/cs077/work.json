@@ -129,11 +129,11 @@
     },
     "evidence": {},
     "dailyDraft": {
-      "meeting": "CS077-2026-12-07",
-      "worked": "Refined and cleaned up the programmer-focused logic flowchart covering Unity lifecycle hooks, pause/state flow, collisions and stat/HUD events, win/loss evaluation, and save/load persistence so connectors and labels don't overlap. Committed the flowchart files to the Notes/ directory in CS077-Gaterollers_Das-Finale.",
-      "next": "Review the committed flowcharts in Notes/ with the team and move on to the next assigned development/documentation task",
-      "blocker": "None at the moment",
-      "evidence": "CS077-Gaterollers_Das-Finale/Notes/Logic_Flowchart.drawio and CS077-Gaterollers_Das-Finale/Notes/User_Flowchart.drawio"
+      "meeting": "CS077-2026-12-09",
+      "worked": "Fixed horizontal text collisions in CargoActionRow and verified CardContainer layout spacing in MainScene so cargo tier rows display cleanly. Wired speed, dual-gun, and shield buff events into PlayerMover, and updated PilotInventory, CargoTierMenuController, and ScoreKeeper to keep cargo counts and menu spends in sync",
+      "next": "Playtest picking up Cat Nip and Fish Snacks and activating the cargo tier buffs in MainScene, then resolve the local Fredoka-Bold SDF.asset / .Rhistory Git state and pull origin/main.",
+      "blocker": "Visual Studio Enterprise 2026 package installation is still finishing up (using VS Code as a workaround), and GitHub Desktop flagged Fredoka-Bold SDF.asset when pulling origin/main.",
+      "evidence": "Assets/Scripts/CargoTierMenuController.cs, Assets/Scripts/PilotInventory.cs, Assets/Scripts/ScoreKeeper.cs, Assets/Scripts/PlayerMover.cs, Assets/Prefabs/CargoActionRow.prefab, Assets/Scenes/MainScene.unity"
     },
     "requirements": [
       {
@@ -227,7 +227,7 @@
         "title": "World Story",
         "owner": "Vinh Khang Nguyen Pham",
         "due": "2026-11-18T23:59",
-        "done": true,
+        "done": false,
         "result": "Character Dialogs",
         "description": "Understanding of the world's story",
         "nodeId": "a8ea11a7-c709-4734-9c37-7f1644dc02ac",
@@ -482,6 +482,34 @@
         "next": "Review the committed flowcharts in Notes/ with the team and move on to the next assigned development/documentation task",
         "blocker": "None at the moment",
         "evidence": "CS077-Gaterollers_Das-Finale/Notes/Logic_Flowchart.drawio and CS077-Gaterollers_Das-Finale/Notes/User_Flowchart.drawio",
+        "tasks": [
+          {
+            "title": "Project core/foundation",
+            "due": "2026-11-18T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Playable Prototype",
+            "due": "2026-12-09T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Modular Architecture",
+            "due": "2026-12-14T23:59",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "revision": 1,
+        "worked": "Fixed horizontal text collisions in CargoActionRow and verified CardContainer layout spacing in MainScene so cargo tier rows display cleanly. Wired speed, dual-gun, and shield buff events into PlayerMover, and updated PilotInventory, CargoTierMenuController, and ScoreKeeper to keep cargo counts and menu spends in sync",
+        "next": "Playtest picking up Cat Nip and Fish Snacks and activating the cargo tier buffs in MainScene, then resolve the local Fredoka-Bold SDF.asset / .Rhistory Git state and pull origin/main.",
+        "blocker": "Visual Studio Enterprise 2026 package installation is still finishing up (using VS Code as a workaround), and GitHub Desktop flagged Fredoka-Bold SDF.asset when pulling origin/main.",
+        "evidence": "Assets/Scripts/CargoTierMenuController.cs, Assets/Scripts/PilotInventory.cs, Assets/Scripts/ScoreKeeper.cs, Assets/Scripts/PlayerMover.cs, Assets/Prefabs/CargoActionRow.prefab, Assets/Scenes/MainScene.unity",
         "tasks": [
           {
             "title": "Project core/foundation",
