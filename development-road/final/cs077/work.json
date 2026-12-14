@@ -130,10 +130,10 @@
     "evidence": {},
     "dailyDraft": {
       "meeting": "CS077-2026-12-09",
-      "worked": "",
-      "next": "",
-      "blocker": "",
-      "evidence": ""
+      "worked": "Worked on the Cargo Tiers UI and Main Menu layout and readability in Unity (MainScene.unity and MainMenu.unity). Aligned row elements and selection hierarchy in CargoActionRow and refined the PILOT CAT title emblem positioning, Title Bob behavior, and dark-brown shadow contrast.",
+      "next": "Pull remote changes from origin/main in GitHub Desktop, check for any scene or prefab conflicts, and verify Title Bob during a longer Play Mode run before pushing.",
+      "blocker": "None right now.",
+      "evidence": "MainMenu.unity, MainScene.unity"
     },
     "requirements": [
       {
@@ -510,6 +510,34 @@
         "next": "Playtest picking up Cat Nip and Fish Snacks and activating the cargo tier buffs in MainScene, then resolve the local Fredoka-Bold SDF.asset / .Rhistory Git state and pull origin/main.",
         "blocker": "Visual Studio Enterprise 2026 package installation is still finishing up (using VS Code as a workaround), and GitHub Desktop flagged Fredoka-Bold SDF.asset when pulling origin/main.",
         "evidence": "Assets/Scripts/CargoTierMenuController.cs, Assets/Scripts/PilotInventory.cs, Assets/Scripts/ScoreKeeper.cs, Assets/Scripts/PlayerMover.cs, Assets/Prefabs/CargoActionRow.prefab, Assets/Scenes/MainScene.unity",
+        "tasks": [
+          {
+            "title": "Project core/foundation",
+            "due": "2026-11-18T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Playable Prototype",
+            "due": "2026-12-09T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Modular Architecture",
+            "due": "2026-12-14T23:59",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "revision": 2,
+        "worked": "Worked on the Cargo Tiers UI and Main Menu layout and readability in Unity (MainScene.unity and MainMenu.unity). Aligned row elements and selection hierarchy in CargoActionRow and refined the PILOT CAT title emblem positioning, Title Bob behavior, and dark-brown shadow contrast.",
+        "next": "Pull remote changes from origin/main in GitHub Desktop, check for any scene or prefab conflicts, and verify Title Bob during a longer Play Mode run before pushing.",
+        "blocker": "None right now.",
+        "evidence": "MainMenu.unity, MainScene.unity",
         "tasks": [
           {
             "title": "Project core/foundation",
