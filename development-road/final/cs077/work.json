@@ -127,7 +127,14 @@
       "personal": "In my role I will update the GDD, the readme and help with coding.",
       "questions": "None"
     },
-    "evidence": {},
+    "evidence": {
+      "core": {
+        "result": "Main Menu (Start, Load, Controls, Leaderboard, Settings, Exit) and Mission Briefing flow into playable biplane flight (WASD/Arrows to fly, Space to shoot, E shield, cargo pickup for Cat Nip CN and Fish Snacks FS), Boss (BOSSDOGG) / pause (Resume, Save, Restart, Quit) / SHOT DOWN! states. Pressing Tab opens the CARGO TIERS menu (CargoTierMenuController.cs) with Time.timeScale pause/resume, a 1-frame frameGuard to prevent double audio on open, pitch-varied UI_Move selection ticks, UI_Click + PilotCat_Arcade_Transform.wav activation audio, cost deduction, and all four power-ups: Cat Nip Boost (3 CN, x2 speed for 3s), Cat Nip Barrage (4 CN, 2-way gun for 3s), Quick Fish Shield (3 FS, shield for 2s), and Fish Invulnerability (6 FS, 6s invulnerability + x1.5 speed + gold glow + music pitch).",
+        "test": "Menu & Briefing to Flight: Click Start -> Mission Briefing -> Start -> Gameplay scene loads with active HUD and player controls; observed gameplay starts cleanly with cargo collection working.\n\nCargo Tiers Double-Audio Guard (frameGuard): Press Tab during flight -> menu opens and pauses gameplay without an immediate duplicate UI_Move tick on frame 1; moving (W/S/Arrows/hover) plays pitch-varied UI_Move once per selection change.\n\nPower-Up Activation & Audio: Select unlocked tier (e.g., Fish Invulnerability 6 FS or Cat Nip Boost 3 CN) and click Use Selected (or Enter/Space) -> UI_Click and PilotCat_Arcade_Transform.wav play, CN/FS cost deducts, buff activates, and gameplay resumes; observed expected sound, cost deduction, and buff behavior.",
+        "link": "",
+        "done": false
+      }
+    },
     "dailyDraft": {
       "meeting": "CS077-2026-12-14",
       "worked": "Worked on the Cargo Tiers UI and Main Menu layout and readability in Unity (MainScene.unity and MainMenu.unity). Aligned row elements and selection hierarchy in CargoActionRow and refined the PILOT CAT title emblem positioning, Title Bob behavior, and dark-brown shadow contrast.",
