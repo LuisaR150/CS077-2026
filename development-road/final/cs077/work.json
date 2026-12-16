@@ -133,14 +133,20 @@
         "test": "Menu & Briefing to Flight: Click Start -> Mission Briefing -> Start -> Gameplay scene loads with active HUD and player controls; observed gameplay starts cleanly with cargo collection working.\n\nCargo Tiers Double-Audio Guard (frameGuard): Press Tab during flight -> menu opens and pauses gameplay without an immediate duplicate UI_Move tick on frame 1; moving (W/S/Arrows/hover) plays pitch-varied UI_Move once per selection change.\n\nPower-Up Activation & Audio: Select unlocked tier (e.g., Fish Invulnerability 6 FS or Cat Nip Boost 3 CN) and click Use Selected (or Enter/Space) -> UI_Click and PilotCat_Arcade_Transform.wav play, CN/FS cost deducts, buff activates, and gameplay resumes; observed expected sound, cost deduction, and buff behavior.",
         "link": "",
         "done": false
+      },
+      "save": {
+        "result": "Saving progress and cargo inventory (Cat Nip / CN and Fish Snacks / FS) from the Pause menu (Save) and loading saved state from the Main Menu (Load) to resume gameplay with restored inventory/progress; (confirm in your save/load script how missing or invalid/corrupted save files are handled, e.g., safe fallback to new/default state or non-crashing error handling without losing app stability).",
+        "test": "Save & Restore Across Restart: Collect CN/FS cargo during flight -> pause and select Save -> close and relaunch the game -> select Load on Main Menu -> expected saved progress and CN/FS inventory to restore cleanly into gameplay; (fill in your exact observed result from testing).\n\nInvalid / Missing Save Handling: (Describe your actual test—e.g., launching with no save file or a malformed/corrupted save file and clicking Load -> expected safe fallback or handled error message without crashing -> fill in what you observed in your build).",
+        "link": "",
+        "done": false
       }
     },
     "dailyDraft": {
-      "meeting": "CS077-2026-12-14",
-      "worked": "Worked on the Cargo Tiers UI and Main Menu layout and readability in Unity (MainScene.unity and MainMenu.unity). Aligned row elements and selection hierarchy in CargoActionRow and refined the PILOT CAT title emblem positioning, Title Bob behavior, and dark-brown shadow contrast.",
-      "next": "Pull remote changes from origin/main in GitHub Desktop, check for any scene or prefab conflicts, and verify Title Bob during a longer Play Mode run before pushing.",
-      "blocker": "None right now.",
-      "evidence": "MainMenu.unity, MainScene.unity"
+      "meeting": "CS077-2026-12-16",
+      "worked": "Refined the Pilot Cat user and programmer logic flowcharts to match the full gameplay flow from Main Menu and MISSION BRIEFING through flight, CARGO TIERS (Tab), power-ups (Cat Nip Boost 3 CN, Cat Nip Barrage 4 CN, Quick Fish Shield 3 FS, Fish Invulnerability 6 FS), BOSSDOGG, pause/save, and SHOT DOWN!. Also drafted the Working project foundation summary, test cases, and evidence notes covering CargoTierMenuController.cs, frameGuard, UI_Move, UI_Click, and PilotCat_Arcade_Transform.wav.",
+      "next": "Verify the latest build and Git commit/file paths, double-check all tested behaviors and explanations for the foundation section, and submit/save the finalized workspace documentation.",
+      "blocker": "None at the moment",
+      "evidence": "CargoTierMenuController.cs, PilotCat_Arcade_Transform.wav, UI_Move, UI_Click, 7d37c217d4cc54e1089a0b9dc7c9817cf1c97abc"
     },
     "requirements": [
       {
@@ -573,6 +579,34 @@
         "next": "Pull remote changes from origin/main in GitHub Desktop, check for any scene or prefab conflicts, and verify Title Bob during a longer Play Mode run before pushing.",
         "blocker": "None right now.",
         "evidence": "MainMenu.unity, MainScene.unity",
+        "tasks": [
+          {
+            "title": "Project core/foundation",
+            "due": "2026-11-18T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Playable Prototype",
+            "due": "2026-12-09T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Modular Architecture",
+            "due": "2026-12-14T23:59",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-16",
+        "revision": 1,
+        "worked": "Refined the Pilot Cat user and programmer logic flowcharts to match the full gameplay flow from Main Menu and MISSION BRIEFING through flight, CARGO TIERS (Tab), power-ups (Cat Nip Boost 3 CN, Cat Nip Barrage 4 CN, Quick Fish Shield 3 FS, Fish Invulnerability 6 FS), BOSSDOGG, pause/save, and SHOT DOWN!. Also drafted the Working project foundation summary, test cases, and evidence notes covering CargoTierMenuController.cs, frameGuard, UI_Move, UI_Click, and PilotCat_Arcade_Transform.wav.",
+        "next": "Verify the latest build and Git commit/file paths, double-check all tested behaviors and explanations for the foundation section, and submit/save the finalized workspace documentation.",
+        "blocker": "None at the moment",
+        "evidence": "CargoTierMenuController.cs, PilotCat_Arcade_Transform.wav, UI_Move, UI_Click, 7d37c217d4cc54e1089a0b9dc7c9817cf1c97abc",
         "tasks": [
           {
             "title": "Project core/foundation",
