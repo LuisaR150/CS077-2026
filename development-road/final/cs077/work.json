@@ -124,7 +124,7 @@
       "stage": 2,
       "returned": true,
       "goal": "Pilot Cat",
-      "personal": "and help with coding.",
+      "personal": "In my role, I helped author the original story, characters, and world design (Duke, Trigger, Catlandia, Watch Dogs Order, and the Catmerica Market vs. Settaria Orphanage endings), updated the GDD (CS077_PILOT_CAT_GDD.md), draw.io logic and user flowcharts, and R01/R02/R05/R09/R20 README/evidence files, and contributed C# and web development—including the CargoTierMenuController 1.5x Invulnerability speed boost, cargo audio feedback, menu arrow-key navigation, Unity Cloud leaderboard linking, SaveManager.ParseAndValidate corrupted-save recovery, and the responsive HTML product page and live leaderboard proxy on Vercel.",
       "questions": "None"
     },
     "evidence": {
